@@ -1,0 +1,1 @@
+One day at the training camp,we decided to order fast food in secret from the coach,and when he left,we ordered a doner and then the coach said he was on his way and we all stuffed the doner into our mouths and ate it quickly:)
